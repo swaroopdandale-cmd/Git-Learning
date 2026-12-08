@@ -18,3 +18,4 @@ function pay (payment){
 }
 
 pay();
+console.log("upi")
