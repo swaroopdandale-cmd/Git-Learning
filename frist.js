@@ -11,3 +11,5 @@ function raju(){
 }
 
 raju();
+
+console.log("footer")
