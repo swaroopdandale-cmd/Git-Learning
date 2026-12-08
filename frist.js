@@ -13,3 +13,8 @@ function raju(){
 raju();
 
 console.log("footer")
+function pay (payment){
+    console.log(payment)
+}
+
+pay();
