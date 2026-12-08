@@ -20,3 +20,8 @@ function pay (payment){
 pay();
 console.log("upi")
 console.log("maharaj")
+
+function hi (){
+console.lo("monu")
+}
+hi();
