@@ -5,3 +5,9 @@ function name(name){
     console.log(name)
 }
 name(swaroop);
+
+function raju(){
+    console.log("raju")
+}
+
+raju();
