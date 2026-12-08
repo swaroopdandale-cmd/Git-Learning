@@ -19,3 +19,4 @@ function pay (payment){
 
 pay();
 console.log("upi")
+console.log("maharaj")
